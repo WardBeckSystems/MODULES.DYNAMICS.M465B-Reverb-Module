@@ -13,6 +13,8 @@ Ward-Beck Systems M465B, 1982|15. Wiki page: [M465B on WBSps.ca](https://wardbec
 
 <!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1982 - M465B - p4.jpg](MANUALS/1982%20-%20M465B%20-%20p4.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
